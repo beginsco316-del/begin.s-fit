@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f7f3ea"/>
+      <stop offset="1" stop-color="#dfe7dc"/>
+    </linearGradient>
+    <linearGradient id="glass" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.9"/>
+      <stop offset="1" stop-color="#d8e2df" stop-opacity="0.88"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="760" fill="url(#bg)"/>
+  <rect x="84" y="86" width="1032" height="588" rx="32" fill="#ffffff" opacity="0.72"/>
+  <rect x="126" y="132" width="948" height="500" rx="24" fill="url(#glass)" stroke="#cbd8d1" stroke-width="3"/>
+  <rect x="178" y="190" width="354" height="176" rx="18" fill="#26443f" opacity="0.94"/>
+  <rect x="590" y="190" width="364" height="92" rx="18" fill="#f0f4ef" stroke="#bfccc6" stroke-width="2"/>
+  <rect x="590" y="310" width="364" height="92" rx="18" fill="#f0f4ef" stroke="#bfccc6" stroke-width="2"/>
+  <rect x="180" y="442" width="204" height="76" rx="16" fill="#e7c987"/>
+  <rect x="420" y="442" width="204" height="76" rx="16" fill="#6c978a"/>
+  <rect x="660" y="442" width="204" height="76" rx="16" fill="#213a36"/>
+  <g fill="#ffffff" opacity="0.9">
+    <rect x="220" y="232" width="110" height="16" rx="8"/>
+    <rect x="220" y="272" width="240" height="14" rx="7" opacity="0.7"/>
+    <rect x="220" y="306" width="184" height="14" rx="7" opacity="0.55"/>
+  </g>
+  <g fill="#33524c" opacity="0.9">
+    <rect x="628" y="224" width="184" height="14" rx="7"/>
+    <rect x="628" y="344" width="236" height="14" rx="7"/>
+  </g>
+  <text x="178" y="596" font-family="Arial, sans-serif" font-size="44" font-weight="800" fill="#183b35">BEGIN:S OFFICE FIT</text>
+  <text x="180" y="634" font-family="Arial, sans-serif" font-size="24" fill="#55736b">Office test-fit request system</text>
+</svg>
